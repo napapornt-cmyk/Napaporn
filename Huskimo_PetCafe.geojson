@@ -1,0 +1,365 @@
+{
+  "type": "FeatureCollection",
+  "name": "Huskimo_PetCafe_EN_Enriched",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "petcafe_001",
+        "type": "pet_cafe",
+        "name": "HUSKIMO x Family x Sandwich & Salad (Pet Café)",
+        "category": "Pet Café / Sandwich & Salad",
+        "description": "Pet-friendly café behind Khon Kaen University (Soi Ing Mo). Husky-friendly zone, family seating, sandwiches and salads.",
+        "open_hours": "Mon–Fri 11:00–20:00; Sat–Sun 10:00–21:00",
+        "phone": "",
+        "address": "Soi Ing Mo, Back of KKU, Sila Subdistrict, Mueang Khon Kaen, Khon Kaen 40000",
+        "parking": "On-site and street-side parking available",
+        "photo_url1": "https://example.com/huskimo_front.jpg",
+        "photo_url2": "",
+        "photo_url3": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8248,
+          16.4752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "transit_01",
+        "type": "transit_stop",
+        "name": "Motorcycle taxi stop (Ing Mo)",
+        "category": "Transit",
+        "description": "Approximate position. Adjust to exact location in Map Viewer.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82509999999999,
+          16.47502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "transit_02",
+        "type": "transit_stop",
+        "name": "Songthaew stop (Soi entrance)",
+        "category": "Transit",
+        "description": "Approximate position. Adjust to exact location in Map Viewer.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82445,
+          16.4751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dropoff_01",
+        "type": "transit_stop",
+        "name": "Car drop-off point",
+        "category": "Transit",
+        "description": "Approximate position. Adjust to exact location in Map Viewer.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8249,
+          16.475450000000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "parking_on_site",
+        "type": "parking",
+        "name": "On-site parking lot",
+        "category": "Parking",
+        "description": "Please park responsibly and keep walkways clear.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "Available",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82486999999999,
+          16.47515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "parking_street",
+        "type": "parking",
+        "name": "Street-side parking (Soi Ing Mo)",
+        "category": "Parking",
+        "description": "Please park responsibly and keep walkways clear.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "Available",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82469999999999,
+          16.4753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "entrance_main",
+        "type": "entrance",
+        "name": "Main entrance (Soi Ing Mo)",
+        "category": "Entrance",
+        "description": "Approximate position. Fine-tune to exact doorway if needed.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82482,
+          16.474980000000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "entrance_secondary",
+        "type": "entrance",
+        "name": "Secondary entrance (sub-soi)",
+        "category": "Entrance",
+        "description": "Approximate position. Fine-tune to exact doorway if needed.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82458,
+          16.475260000000002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "zone_play",
+        "type": "pet_zone",
+        "name": "Pet play zone",
+        "category": "Pet Zone",
+        "description": "Outdoor/covered play area for dogs. Keep pets on leash if required.",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              102.8248,
+              16.4752
+            ],
+            [
+              102.8249,
+              16.4752
+            ],
+            [
+              102.8249,
+              16.47526
+            ],
+            [
+              102.8248,
+              16.47526
+            ],
+            [
+              102.8248,
+              16.4752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "zone_wash",
+        "type": "pet_zone",
+        "name": "Pet wash / grooming corner",
+        "category": "Pet Zone",
+        "description": "Quick wash/grooming corner (approximate footprint).",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              102.82469999999999,
+              16.475155
+            ],
+            [
+              102.82477999999999,
+              16.475155
+            ],
+            [
+              102.82477999999999,
+              16.475205000000003
+            ],
+            [
+              102.82469999999999,
+              16.475205000000003
+            ],
+            [
+              102.82469999999999,
+              16.475155
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi_atm",
+        "type": "poi",
+        "name": "ATM (near intersection)",
+        "category": "ATM",
+        "description": "Approximate position for neighborhood context.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82448,
+          16.47542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi_store",
+        "type": "poi",
+        "name": "Convenience store",
+        "category": "Convenience Store",
+        "description": "Approximate position for neighborhood context.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.82502,
+          16.47534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi_vet",
+        "type": "poi",
+        "name": "Pet shop / Vet (area)",
+        "category": "Pet Services",
+        "description": "Approximate position for neighborhood context.",
+        "open_hours": "",
+        "phone": "",
+        "address": "",
+        "parking": "",
+        "photo_url1": "",
+        "social_facebook": "",
+        "social_instagram": "",
+        "last_update": "2025-10-26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8252,
+          16.47518
+        ]
+      }
+    }
+  ]
+}
